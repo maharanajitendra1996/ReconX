@@ -1,0 +1,33 @@
+{
+  "app": {
+    "name": "ReconX",
+    "version": "1.0.0",
+    "description": "Automated Web Reconnaissance Toolkit for authorized security assessments"
+  },
+  "dns": {
+    "record_types": ["A", "AAAA", "MX", "NS", "TXT", "CNAME"],
+    "timeout_seconds": 5.0,
+    "lifetime_seconds": 8.0
+  },
+  "port_scanner": {
+    "common_ports": [21, 22, 25, 53, 80, 110, 143, 443, 465, 587, 993, 995, 3306, 5432, 6379, 8080, 8443],
+    "default_timeout_seconds": 1.5,
+    "max_ports_per_scan": 1024,
+    "max_workers": 25,
+    "rate_limit_delay_seconds": 0.01
+  },
+  "http": {
+    "timeout_seconds": 10.0,
+    "max_redirects": 5,
+    "user_agent": "ReconX/1.0.0 (Authorized Security Reconnaissance)",
+    "safe_methods": ["GET", "HEAD", "OPTIONS"]
+  },
+  "ssl": {
+    "port": 443,
+    "timeout_seconds": 5.0
+  },
+  "reports": {
+    "output_dir": "reports",
+    "default_format": "json"
+  }
+}
